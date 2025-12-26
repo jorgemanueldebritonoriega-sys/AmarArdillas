@@ -1,0 +1,10 @@
+## Interface: 50400
+## Title: Amar Ardillas
+## Notes: Ama a todas las alimañas de Azeroth de forma eficiente.
+## Author: Racudu
+## Version: 1.0
+## RequiredDeps: TomTom
+## SavedVariables: AmarArdillasDB
+
+AmarArdillas_Data.lua
+AmarArdillas.lua
