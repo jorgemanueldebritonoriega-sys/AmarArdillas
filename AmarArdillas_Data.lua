@@ -1,5 +1,5 @@
 -- ============================================================
---   BASE DE DATOS (SEPARADA)
+--   BASE DE DATOS (SEPARADA) 
 -- ============================================================
 
 -- Tabla Global accesible desde el otro archivo

@@ -2,7 +2,7 @@
 ## Title: Amar Ardillas
 ## Notes: Ama a todas las alimañas de Azeroth de forma eficiente.
 ## Author: Racudu
-## Version: 1.0.0.1
+## Version: 1.0.0.2
 ## RequiredDeps: TomTom
 ## SavedVariables: AmarArdillasDB
 
